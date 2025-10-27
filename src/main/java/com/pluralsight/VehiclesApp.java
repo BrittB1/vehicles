@@ -3,19 +3,10 @@ package com.pluralsight;
 public class VehiclesApp {
     public static void main(String[] args) {
 
-        Car fordExplorer = new Car();
-        SemiTruck macTruck = new SemiTruck();
-        Moped littleScooter = new Moped();
-        Hovercraft swampMaster = new Hovercraft();
+        Car fordExplorer = new Car("Jet Black", 4, 150, 25);
+        SemiTruck macTruck = new SemiTruck("Hydrant Red",2,1000,70);
+        Moped littleScooter = new Moped("Sky Blue",1,20,12);
+        Hovercraft swampMaster = new Hovercraft("Hunter Green",7,250,50);
 
-        fordExplorer.setColor("Jet Black");
-        macTruck.setColor("Hydrant Red");
-        littleScooter.setColor("Sky Blue");
-        swampMaster.setColor("Hunter Green");
-
-        fordExplorer.setNumberOfPassengers(4);
-        macTruck.setNumberOfPassengers(2);
-        littleScooter.setNumberOfPassengers(1);
-        swampMaster.setNumberOfPassengers(7);
     }
 }
